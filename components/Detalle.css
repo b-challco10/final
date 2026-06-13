@@ -1,0 +1,15 @@
+.detalle {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+.nombreEjercicio {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffffff;
+}
+.span {
+    font-size: 14px;
+    color: #666;
+}
