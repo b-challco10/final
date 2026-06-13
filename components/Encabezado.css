@@ -4,14 +4,14 @@
     align-items: center;
     padding: 20px;
     background-color: #f0f0f0;
-    font-family: roboto, sans-serif;
+    font-family: roboto, sans-serif ;
 }
 .titulo {
-    font-size: 16px;
-    font-weight: bold;
+    font-size: 16px ;
+    font-weight: bold ;
     color: #333;
 }
 .numero {
-    font-size: 16px;
-    color: #666;
+    font-size: 16px ;
+    color: #666 ;
 }
